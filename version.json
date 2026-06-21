@@ -1,0 +1,8 @@
+{
+  "name": "Meta_Auto",
+  "version": "0.1.0",
+  "stage": "init",
+  "date": "2026-06-21",
+  "role": "sub-master in-auto Android-display/mirror-ecosysteem",
+  "members": ["AutoMirror", "Autoredirect", "HorseOnTheGo", "MirrorCast", "Android2AndroidMirror"]
+}
